@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>x402 Economics &amp; Delivery-Proof Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="badge">ZERO-SIGNUP CLIENT-SIDE EXPLORER</div>
+      <h1>x402 Economics &amp; Delivery-Proof Explorer</h1>
+      <p class="subtitle">
+        Why median x402 APIs make <strong>$0.21/mo</strong> while top endpoints clear <strong>$1,000+</strong> — plus a live Web Crypto <code>SHA-256</code> <code>deliveryReceipt</code> verifier.
+      </p>
+    </header>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>1. Client-Side SHA-256 <code>deliveryReceipt</code> Verifier</h2>
+        <div class="presets">
+          <button id="preset-valid" class="btn btn-primary">Load Valid SubLeak Receipt</button>
+          <button id="preset-tampered" class="btn btn-warn">Load Tampered Payload</button>
+        </div>
+      </div>
+      <div class="verifier-grid">
+        <div class="field">
+          <label for="payload-input">Delivered JSON Payload</label>
+          <textarea id="payload-input" rows="8" spellcheck="false"></textarea>
+        </div>
+        <div class="field">
+          <label for="receipt-input"><code>X-Payment-Response</code> / <code>deliveryReceipt</code> JSON</label>
+          <textarea id="receipt-input" rows="8" spellcheck="false"></textarea>
+        </div>
+      </div>
+      <div class="verify-bar">
+        <button id="btn-verify" class="btn btn-primary">Verify SHA-256 Proof</button>
+        <div id="verify-status" class="status-pill">Ready to verify</div>
+      </div>
+      <div id="verify-details" class="details-box tabular"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>2. x402 Funnel &amp; Economics Simulator</h2>
+        <span class="tag">Source: r/x402 &amp; r/AgentsOfAI (Dec 2026)</span>
+      </div>
+      <div class="stats-row">
+        <div class="stat">
+          <span class="label">MEDIAN SELLER</span>
+          <span class="val">$0.21<small>/mo</small></span>
+        </div>
+        <div class="stat">
+          <span class="label">TOP WINNERS</span>
+          <span class="val accent">$1,000+<small>/mo</small></span>
+        </div>
+        <div class="stat">
+          <span class="label">RAW-URL DROP-OFF</span>
+          <span class="val warn">73%</span>
+        </div>
+        <div class="stat">
+          <span class="label">ESCROW THRESHOLD</span>
+          <span class="val">$75+</span>
+        </div>
+      </div>
+
+      <div class="sim-grid">
+        <div class="sim-controls">
+          <label>Price per Call: <strong id="lbl-price">$0.01</strong>
+            <input id="sim-price" type="range" min="0.002" max="0.50" step="0.002" value="0.01" />
+          </label>
+          <label>Daily Agent Impressions: <strong id="lbl-impr">500</strong>
+            <input id="sim-impr" type="range" min="50" max="5000" step="50" value="500" />
+          </label>
+          <div class="toggles">
+            <label class="chk"><input type="checkbox" id="chk-summary" checked /> Plain-English Task Summary (+2.7x)</label>
+            <label class="chk"><input type="checkbox" id="chk-sample" checked /> Free 1-Click Sample (+2.1x)</label>
+            <label class="chk"><input type="checkbox" id="chk-receipt" checked /> Signed SHA-256 Receipt (+1.8x)</label>
+          </div>
+        </div>
+        <div class="sim-output">
+          <div class="sim-metric">
+            <span>Projected Conversion Rate</span>
+            <strong id="out-conv" class="tabular">0.0%</strong>
+          </div>
+          <div class="sim-metric">
+            <span>Projected Monthly Revenue</span>
+            <strong id="out-rev" class="tabular accent">$0.00</strong>
+          </div>
+          <div class="sim-metric">
+            <span>Recommended Settlement Rail</span>
+            <strong id="out-rail" class="tabular">x402 Micropayment</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
