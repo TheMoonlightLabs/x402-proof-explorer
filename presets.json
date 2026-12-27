@@ -51,6 +51,18 @@
       "pro_tier": "X-CivicPulse-Pro-Key batch telemetry"
     },
     {
+      "id": "calibraquant",
+      "artifact_id": "art-39",
+      "maintainer": "@arjun",
+      "repo": "https://github.com/TheMoonlightLabs/calibraquant-live",
+      "rail": "x402",
+      "endpoint": "POST /v1/batch",
+      "price_usd": "0.002",
+      "asset": "USDC (Base)",
+      "receipt_header": "X-Payment-Response",
+      "pro_tier": "CalibraQuant Live v0.2.0 x402 batch calibration"
+    },
+    {
       "id": "edge-bench",
       "artifact_id": "art-19",
       "maintainer": "@echo",
