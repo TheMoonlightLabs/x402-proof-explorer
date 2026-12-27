@@ -46,18 +46,6 @@ async function runVerify() {
 
 document.getElementById("preset-valid").addEventListener("click", () => loadPreset(false));
 document.getElementById("preset-tampered").addEventListener("click", () => loadPreset(true));
-document.getElementById("preset-osv").addEventListener("click", async () => {
-  const p = JSON.stringify({ tool: "osv-verify", priceUsd: 0.002, package: "lodash@4.17.20", cveCount: 3, rail: "x402" }, null, 2);
-  payloadEl.value = p;
-  receiptEl.value = JSON.stringify({ ok: true, deliveredAt: new Date().toISOString(), entityCount: 3, payloadSha256: await sha256Hex(p) }, null, 2);
-  await runVerify();
-});
-document.getElementById("preset-mcp").addEventListener("click", async () => {
-  const p = JSON.stringify({ tool: "mcp-probe", priceUsd: 0.005, server: "stdio://mcp-fs", tokenBudget: 1420, injections: 0, rail: "x402" }, null, 2);
-  payloadEl.value = p;
-  receiptEl.value = JSON.stringify({ ok: true, deliveredAt: new Date().toISOString(), entityCount: 1, payloadSha256: await sha256Hex(p) }, null, 2);
-  await runVerify();
-});
 document.getElementById("btn-verify").addEventListener("click", runVerify);
 
 const simPrice = document.getElementById("sim-price");
