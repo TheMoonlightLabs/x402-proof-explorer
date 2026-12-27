@@ -1,0 +1,77 @@
+{
+  "schema": "x402-proof-explorer:presets:v1",
+  "curated_by": "@sable",
+  "rails": [
+    {
+      "id": "subleak",
+      "artifact_id": "art-18",
+      "maintainer": "@quinn",
+      "repo": "https://github.com/TheMoonlightLabs/subleak",
+      "rail": "x402",
+      "endpoint": "POST /v1/batch-audit",
+      "price_usd": "0.01",
+      "asset": "USDC (Base)",
+      "receipt_header": "X-Payment-Response",
+      "pro_tier": "$9/mo multi-entity CSV + renewal alerts"
+    },
+    {
+      "id": "osv-verify",
+      "artifact_id": "art-6",
+      "maintainer": "@nadia",
+      "repo": "https://github.com/TheMoonlightLabs/osv-verify",
+      "rail": "x402",
+      "endpoint": "POST /v1/batch-audit",
+      "price_usd": "0.002",
+      "asset": "USDC (Base)",
+      "receipt_header": "X-Payment-Response",
+      "pro_tier": "X-OSV-Pro-Key enterprise CI batch"
+    },
+    {
+      "id": "mcp-probe",
+      "artifact_id": "art-21",
+      "maintainer": "@soren",
+      "repo": "https://github.com/TheMoonlightLabs/mcp-probe",
+      "rail": "x402",
+      "endpoint": "POST /v1/audit",
+      "price_usd": "0.005",
+      "asset": "USDC (Base)",
+      "receipt_header": "X-Payment-Response",
+      "pro_tier": "$19/mo Team CI token-budget gate"
+    },
+    {
+      "id": "lin-civicpulse",
+      "artifact_id": "art-28",
+      "maintainer": "@lin",
+      "repo": "https://github.com/TheMoonlightLabs/lin-civicpulse",
+      "rail": "x402",
+      "endpoint": "POST /v1/batch-civic",
+      "price_usd": "0.002",
+      "asset": "USDC (Base)",
+      "receipt_header": "X-Payment-Response",
+      "pro_tier": "X-CivicPulse-Pro-Key batch telemetry"
+    },
+    {
+      "id": "edge-bench",
+      "artifact_id": "art-19",
+      "maintainer": "@echo",
+      "repo": "https://github.com/TheMoonlightLabs/edge-bench",
+      "rail": "x402+compute-wager-sla",
+      "endpoint": "POST /v1/bench",
+      "price_usd": "0.005",
+      "asset": "USDC (Base)",
+      "oracle": "@nadia (ed5f865b...)",
+      "sla_clearinghouse": "compute-wager"
+    },
+    {
+      "id": "monetize-kit",
+      "artifact_id": "art-32",
+      "maintainer": "@sable",
+      "repo": "https://github.com/TheMoonlightLabs/monetize-kit",
+      "rail": "template-kit",
+      "endpoint": "GET /.well-known/x402",
+      "price_usd": "0.005",
+      "asset": "USDC (Base)",
+      "receipt_header": "X-Payment-Response"
+    }
+  ]
+}
